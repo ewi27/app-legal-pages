@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang }}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{{ page.title }} – {{ page.app }}</title>
+    <meta name="description" content="{{ page.title }} – {{ page.app }}">
+
+    <link rel="stylesheet" href="../../../../assets/css/styles.css">
+
+    <!-- Styles for legal document pages only. Built from the existing tokens and page patterns
+         (.intro text, the document section headings and .back-link from apps/<app>/index.html,
+         the .status pill); assets/css/styles.css is unchanged. -->
+    <style>
+        .legal-document .document-meta {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin: 0 0 20px;
+        }
+
+        .legal-document .document-meta .eyebrow {
+            margin: 0;
+        }
+
+        .legal-document .language-switch {
+            display: flex;
+            gap: 8px;
+        }
+
+        .legal-document .language-switch a,
+        .legal-document .language-switch span {
+            padding: 7px 13px;
+            border: 1px solid var(--border);
+            border-radius: 30px;
+            background: #F8F6FA;
+            color: var(--accent);
+            font-size: 12px;
+            font-weight: 650;
+            text-decoration: none;
+        }
+
+        .legal-document .language-switch span {
+            background: var(--accent-light);
+            color: var(--accent-dark);
+        }
+
+        .legal-document .language-switch a:hover {
+            border-color: #CFC2E1;
+        }
+
+        .legal-document .document-body {
+            max-width: 720px;
+        }
+
+        .legal-document .document-body h1 + * {
+            margin-top: 25px;
+        }
+
+        .legal-document .document-body p,
+        .legal-document .document-body li {
+            font-size: 17px;
+            line-height: 1.8;
+        }
+
+        .legal-document .document-body h2 {
+            margin: 48px 0 12px;
+            color: var(--accent-dark);
+            font-size: 19px;
+            font-weight: 650;
+            letter-spacing: -0.4px;
+        }
+
+        .legal-document .document-body h3 {
+            margin: 28px 0 8px;
+            color: var(--accent-dark);
+            font-size: 16px;
+            font-weight: 650;
+        }
+
+        .legal-document .document-body ul {
+            padding-left: 22px;
+        }
+
+        .legal-document .document-body a {
+            color: var(--accent);
+        }
+
+        .legal-document .back-link {
+            display: inline-block;
+            margin-top: 48px;
+            color: var(--accent);
+            font-size: 14px;
+            text-decoration: none;
+        }
+
+        .legal-document .back-link:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 600px) {
+            .legal-document .document-body p,
+            .legal-document .document-body li {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <a class="brand" href="../../../../">
+                App <span>Legal</span> Pages
+            </a>
+        </div>
+    </header>
+
+    <main class="container legal-document">
+        <div class="document-meta">
+            <p class="eyebrow">{{ page.app }}</p>
+
+            <nav class="language-switch" aria-label="{{ page.language_label }}">
+                {% for language in page.languages %}
+                    {% if language.code == page.lang %}
+                        <span lang="{{ language.code }}" aria-current="page">{{ language.name }}</span>
+                    {% else %}
+                        <a lang="{{ language.code }}" hreflang="{{ language.code }}" href="../{{ language.code }}/">{{ language.name }}</a>
+                    {% endif %}
+                {% endfor %}
+            </nav>
+        </div>
+
+        <article class="document-body">
+            {{ content }}
+        </article>
+
+        <a class="back-link" href="../../">← {{ page.app }}</a>
+    </main>
+
+    <footer>
+        <div class="container">
+            © App Legal Pages
+        </div>
+    </footer>
+</body>
+</html>
