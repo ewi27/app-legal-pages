@@ -10,44 +10,48 @@ languages:
   - code: en
     name: English
 ---
-# Terms of Use
+# Terms of Use: What's Gone?
 
-Effective date: 1 December 2026
+Last updated: 2 December 2026
 
-## Publisher
+## 1. About these terms
 
-The game What's Gone? (Polish name: Znikajki) is published by Ewelina Danowska, a private individual in Poland. Contact: ewi2713@gmail.com.
-
-## What the game is
-
-What's Gone? is a free memory game for children aged 4–7. No internet connection is needed to play. The game has no accounts, purchases or ads.
-
-## Who may use it and accepting these terms
+What's Gone? (Polish name: Znikajki, "the game") is provided by Ewelina Danowska, a private individual in Poland ("we", "us"). Your use of the game is governed by Apple's Licensed Application End User License Agreement ("Standard EULA") together with these terms. These terms complement it; if they conflict, Apple's agreement prevails.
 
 The game is meant for children playing under a parent's or guardian's supervision. By using the game, you accept these terms. If you let a child use the game, you accept them as the child's parent or guardian.
 
-## Licence
+## 2. Free game without ads
 
-The game is downloaded from the App Store. Your right to use it is set out in Apple's Licensed Application End User License Agreement (the standard EULA). These terms complement it; if they conflict, Apple's agreement prevails.
+The game is free to use and shows no ads. No internet connection is needed to play, and the game has no accounts. How the game handles data is described in our Privacy Policy.
 
-All of the publisher's rights in the game and its elements, including the illustrations, sounds and texts, are reserved. They may not be copied, distributed or used outside the game without the publisher's permission, except as the law allows.
+## 3. In-app purchases
 
-## Availability and changes to the game
+The game offers no in-app purchases or subscriptions.
 
-The game is provided free of charge. The publisher may update it, change its content or stop offering it. Game progress is stored on the device. Resetting progress or deleting the app removes it from the device; earlier device backups may still contain it, as described in the Privacy Policy.
+## 4. Acceptable use
 
-## Liability
+Do not misuse the game: for example, do not attempt to reverse engineer it (except where the law expressly allows it), interfere with its operation, or use it in breach of the law.
 
-The publisher's liability is limited to the extent permitted by applicable law. These terms don't limit any liability that cannot be limited or excluded by law, nor any rights consumers have under mandatory law.
+All our rights in the game and its elements, including the illustrations, sounds and texts, are reserved. They may not be copied, distributed or used outside the game without our permission, except as the law allows.
 
-## Governing law
+## 5. Availability and changes
 
-To the extent not governed by Apple's licence agreement, these terms are governed by Polish law. If you use the game as a consumer whose habitual residence is in another country, you keep the protection given to you by the mandatory laws of that country.
+We work to keep the game running well, but we cannot guarantee it will always be available or error-free. We may update it, change its content or stop offering it.
 
-## Changes to these terms
+Game progress is stored on your device. Resetting progress or deleting the game removes it from the device; earlier device backups may still contain it, as described in the Privacy Policy. If you want to keep progress, for example when changing devices, please keep your device backups turned on.
 
-These terms may change, for example when the way the game works changes. The current version is available in the game and at https://ewi27.github.io/app-legal-pages/apps/znikajki/terms-of-use/en/ together with its effective date.
+## 6. Liability
 
-## Contact
+Our liability is limited to the extent permitted by applicable law. Nothing in these terms limits liability that cannot be limited or excluded by law, including for intent or gross negligence, or your statutory rights as a consumer.
 
-Questions about the game or these terms: ewi2713@gmail.com.
+## 7. Consumers in the EU
+
+If you are a consumer, you keep all rights granted by the mandatory law of your country of habitual residence. To the extent not governed by Apple's licence agreement, these terms are governed by Polish law, without depriving you of that protection. You may also use the out-of-court consumer dispute resolution options available in your country.
+
+## 8. Changes to these terms
+
+We may update these terms, for example when the way the game works changes. The date at the top shows the latest version. We will announce significant changes on this page and in the App Store update notes. The current version is available in the game and at https://ewi27.github.io/app-legal-pages/apps/znikajki/terms-of-use/en/.
+
+## 9. Contact
+
+ewi2713@gmail.com
