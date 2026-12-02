@@ -57,7 +57,7 @@ We don't receive this data and can't see it. It can't identify the child or the 
 
 ### Children and families
 
-- **Data:** none. What's Gone? is designed for children aged 4–7 and their families. The game collects no data from children, has no accounts, chat or sharing between users, shows no ads, offers no purchases and contains no links that leave the game.
+- **Data:** none. What's Gone? is designed for children and their families. The game collects no data from children, has no accounts, chat or sharing between users, shows no ads, offers no purchases and contains no links that leave the game.
 
 Providing data is not required to use the game. Without an e-mail address we just can't reply to a message.
 
@@ -93,7 +93,7 @@ We don't profile users, and we don't make any decisions about you based solely o
 
 ## 9. Children
 
-The game is designed for children aged 4–7 playing under a parent's or guardian's supervision. We collect no information from children, including personal information as defined by the US Children's Online Privacy Protection Act (COPPA). We ask that parents and guardians, not children, contact us.
+The game is designed for children playing under a parent's or guardian's supervision. We collect no information from children, including personal information as defined by the US Children's Online Privacy Protection Act (COPPA). We ask that parents and guardians, not children, contact us.
 
 ## 10. Changes to this policy
 

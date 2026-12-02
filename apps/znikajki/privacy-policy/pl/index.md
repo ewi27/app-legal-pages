@@ -57,7 +57,7 @@ Nie otrzymujemy tych danych i nie możemy ich zobaczyć. Nie pozwalają one zide
 
 ### Dzieci i rodziny
 
-- **Dane:** brak. Znikajki są przeznaczone dla dzieci w wieku 4–7 lat i ich rodzin. Gra nie zbiera od dzieci żadnych danych, nie ma kont, czatu ani wymiany treści między użytkownikami, nie wyświetla reklam, nie oferuje zakupów i nie zawiera linków prowadzących poza grę.
+- **Dane:** brak. Znikajki są przeznaczone dla dzieci i ich rodzin. Gra nie zbiera od dzieci żadnych danych, nie ma kont, czatu ani wymiany treści między użytkownikami, nie wyświetla reklam, nie oferuje zakupów i nie zawiera linków prowadzących poza grę.
 
 Podanie danych nie jest wymagane, żeby korzystać z gry. Bez adresu e-mail nie możemy jedynie odpowiedzieć na wiadomość.
 
@@ -93,7 +93,7 @@ Nie profilujemy użytkowników i nie podejmujemy wobec Ciebie decyzji opartych w
 
 ## 9. Dzieci
 
-Gra jest przeznaczona dla dzieci w wieku 4–7 lat, które korzystają z niej pod opieką rodzica lub opiekuna. Nie zbieramy od dzieci żadnych informacji, w tym danych osobowych w rozumieniu amerykańskich przepisów o ochronie prywatności dzieci w internecie (COPPA). O kontakt prosimy rodziców i opiekunów, a nie dzieci.
+Gra jest przeznaczona dla dzieci, które korzystają z niej pod opieką rodzica lub opiekuna. Nie zbieramy od dzieci żadnych informacji, w tym danych osobowych w rozumieniu amerykańskich przepisów o ochronie prywatności dzieci w internecie (COPPA). O kontakt prosimy rodziców i opiekunów, a nie dzieci.
 
 ## 10. Zmiany polityki
 
