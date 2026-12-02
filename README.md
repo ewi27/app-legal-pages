@@ -1,6 +1,6 @@
 # app-legal-pages
 
-Public Privacy Policies and Terms of Use for the apps, published with GitHub Pages at
+Public support pages, Privacy Policies and Terms of Use for the apps, published with GitHub Pages at
 https://ewi27.github.io/app-legal-pages/.
 
 ## Structure
@@ -13,6 +13,7 @@ _layouts/legal.html                          template for legal documents (its o
 apps/<slug>/index.html                       app page with links to its documents
 apps/<slug>/privacy-policy/<lang>/index.md   Privacy Policy in one language
 apps/<slug>/terms-of-use/<lang>/index.md     Terms of Use in one language
+apps/<slug>/support/<lang>/index.md          support page in one language (same layout)
 ```
 
 `<slug>` is the app's short lowercase name; `<lang>` is a language code (`pl`, `en`, ...).
