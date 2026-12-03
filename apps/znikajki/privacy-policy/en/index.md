@@ -1,6 +1,6 @@
 ---
 layout: legal
-app: Znikajki
+app: "What's Gone?"
 title: Privacy Policy
 lang: en
 language_label: Language
