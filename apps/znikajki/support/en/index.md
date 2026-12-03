@@ -1,6 +1,6 @@
 ---
 layout: legal
-app: Znikajki
+app: "What's Gone?"
 title: Support
 lang: en
 language_label: Language

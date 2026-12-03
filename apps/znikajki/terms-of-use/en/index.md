@@ -1,6 +1,6 @@
 ---
 layout: legal
-app: Znikajki
+app: "What's Gone?"
 title: Terms of Use
 lang: en
 language_label: Language
