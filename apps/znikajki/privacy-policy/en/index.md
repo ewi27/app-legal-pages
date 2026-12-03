@@ -12,13 +12,13 @@ languages:
 ---
 # Privacy Policy: What's Gone?
 
-Last updated: 2 December 2026
+Last updated: 3 December 2026
 
 **In short:** What's Gone? (Polish name: Znikajki) has no accounts and doesn't ask for a name, age or e-mail address. Everything a child achieves in the game stays on the device. The game is free: it has no ads, purchases, analytics tools or tracking, and it doesn't connect to the internet by itself. We process your data only if you write to us.
 
 ## 1. Who is responsible for your data
 
-The controller of your personal data is Ewelina Danowska, a private individual in Poland who publishes the game ("we", "us"). You can reach us at ewi2713@gmail.com.
+The controller of your personal data is Ewelina Danowska, who publishes the game ("we", "us"). You can reach us at ewi2713@gmail.com.
 
 ## 2. Data that stays on your device
 

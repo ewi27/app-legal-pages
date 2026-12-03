@@ -12,11 +12,11 @@ languages:
 ---
 # Warunki korzystania: Znikajki
 
-Ostatnia aktualizacja: 2 grudnia 2026
+Ostatnia aktualizacja: 3 grudnia 2026
 
 ## 1. O tych warunkach
 
-Grę Znikajki (w wersji angielskiej „What's Gone?”, dalej „gra”) udostępnia Ewelina Danowska, osoba prywatna z Polski („my”, „nas”). Korzystanie z gry regulują standardowa umowa licencyjna Apple dla aplikacji (Licensed Application End User License Agreement, „Standardowa umowa EULA”) oraz te warunki. Te warunki ją uzupełniają; w razie sprzeczności pierwszeństwo ma umowa Apple.
+Grę Znikajki (w wersji angielskiej „What's Gone?”, dalej „gra”) udostępnia Ewelina Danowska („my”, „nas”). Korzystanie z gry regulują standardowa umowa licencyjna Apple dla aplikacji (Licensed Application End User License Agreement, „Standardowa umowa EULA”) oraz te warunki. Te warunki ją uzupełniają; w razie sprzeczności pierwszeństwo ma umowa Apple.
 
 Gra jest przeznaczona dla dzieci, które korzystają z niej pod opieką rodzica lub opiekuna. Korzystając z gry, akceptujesz te warunki. Jeśli udostępniasz grę dziecku, akceptujesz je jako jego rodzic lub opiekun.
 

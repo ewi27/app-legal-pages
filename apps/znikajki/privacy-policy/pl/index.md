@@ -12,13 +12,13 @@ languages:
 ---
 # Polityka prywatności: Znikajki
 
-Ostatnia aktualizacja: 2 grudnia 2026
+Ostatnia aktualizacja: 3 grudnia 2026
 
 **W skrócie:** Znikajki (w wersji angielskiej „What's Gone?”) nie mają kont i nie pytają o imię, wiek ani adres e-mail. Wszystko, co dziecko osiągnie w grze, zostaje na urządzeniu. Gra jest bezpłatna: nie ma w niej reklam, zakupów, narzędzi analitycznych ani śledzenia i sama nie łączy się z internetem. Twoje dane przetwarzamy tylko wtedy, gdy do nas napiszesz.
 
 ## 1. Kto odpowiada za Twoje dane
 
-Administratorem Twoich danych osobowych jest Ewelina Danowska, osoba prywatna z Polski, wydawca gry („my”, „nas”). Możesz się z nami skontaktować pod adresem ewi2713@gmail.com.
+Administratorem Twoich danych osobowych jest Ewelina Danowska, wydawca gry („my”, „nas”). Możesz się z nami skontaktować pod adresem ewi2713@gmail.com.
 
 ## 2. Dane, które zostają na urządzeniu
 
