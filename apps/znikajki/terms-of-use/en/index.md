@@ -12,11 +12,11 @@ languages:
 ---
 # Terms of Use: What's Gone?
 
-Last updated: 2 December 2026
+Last updated: 3 December 2026
 
 ## 1. About these terms
 
-What's Gone? (Polish name: Znikajki, "the game") is provided by Ewelina Danowska, a private individual in Poland ("we", "us"). Your use of the game is governed by Apple's Licensed Application End User License Agreement ("Standard EULA") together with these terms. These terms complement it; if they conflict, Apple's agreement prevails.
+What's Gone? (Polish name: Znikajki, "the game") is provided by Ewelina Danowska ("we", "us"). Your use of the game is governed by Apple's Licensed Application End User License Agreement ("Standard EULA") together with these terms. These terms complement it; if they conflict, Apple's agreement prevails.
 
 The game is meant for children playing under a parent's or guardian's supervision. By using the game, you accept these terms. If you let a child use the game, you accept them as the child's parent or guardian.
 
